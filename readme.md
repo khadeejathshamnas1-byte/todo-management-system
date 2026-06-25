@@ -1,6 +1,6 @@
-# Todo Backend Project
+# Todo management Project
 
-This is a Todo Backend Application built using Python Flask and SQLite.
+This is a Todo Application built using Python Flask and SQLite.
 
 ## Features
 
